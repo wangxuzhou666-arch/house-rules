@@ -10,6 +10,10 @@ What an external code reviewer (Claude Code's built-in `/code-review`) keeps fin
 your code becomes written, versioned rules. You approve each rule change one by one. The
 rules are compiled into a short digest that both your coding session and the next review read.
 
+I measured one thing: whether a rule learned from one finding still holds on a new case. In
+round 1 the rules passed 1 case of 7. The rule changed the label the reviewer put on a problem,
+not what it found. [Details](#the-generalization-check).
+
 [Why this exists](#why-this-exists) · [The loop](#the-loop) · [Limits](#limits) · [Try it for free](#try-it-for-free) · [Install](#install) · [Quickstart](#quickstart) · [Make it yours](#make-it-yours) · [Cost controls](#cost-controls)
 
 ## Why this exists
