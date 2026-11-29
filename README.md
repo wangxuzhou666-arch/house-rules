@@ -2,6 +2,8 @@ English | [中文](README.zh.md)
 
 # house-rules
 
+[![CI](https://github.com/wangxuzhou666-arch/house-rules/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/wangxuzhou666-arch/house-rules/actions/workflows/ci.yml?query=branch%3Amain)
+
 An attempt to turn a general coding agent into a personal one: grow your own house rules from code review.
 
 What an external code reviewer (Claude Code's built-in `/code-review`) keeps finding in

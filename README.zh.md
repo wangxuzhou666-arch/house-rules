@@ -2,6 +2,8 @@
 
 # house-rules
 
+[![CI](https://github.com/wangxuzhou666-arch/house-rules/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/wangxuzhou666-arch/house-rules/actions/workflows/ci.yml?query=branch%3Amain)
+
 尝试把通用的 coding agent 变成懂你的 personal coding agent：从 code review 里，长出你自己的 house rules。
 
 外部 code reviewer（Claude Code 内置的 `/code-review`）在你的代码里反复发现的问题，
