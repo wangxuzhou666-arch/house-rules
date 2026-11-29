@@ -51,8 +51,11 @@ class DirectLabelTest(RepoCase):
         with contextlib.redirect_stderr(stderr), self.assertRaises(SystemExit):
             build_parser().parse_args(["label", "r1-1", "--outcome", "wontfix"])
         self.assertIn("invalid choice: 'wontfix'", stderr.getvalue())
+        # The usage lines list the choices too, so only the error line can show the message names what is allowed;
+        # whether argparse quotes them there depends on the Python patch release (3.12.16 does not).
+        (error_line,) = [line for line in stderr.getvalue().splitlines() if "error:" in line]
         for known in OUTCOMES:
-            self.assertIn(repr(known), stderr.getvalue())  # the message names what is allowed
+            self.assertIn(known, error_line)
         before = self.ledger_bytes()
         with self.assertRaises(SystemExit):
             self.cli("label", "r1-1", "--outcome", "wontfix")
